@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#3e4943","on-primary":"#ffffff","on-secondary-fixed-variant":"#3f465c","inverse-primary":"#7bd8b1","on-error":"#ffffff","outline":"#6e7a73","on-secondary-container":"#5c647a","background":"#f8f9ff","on-surface":"#0b1c30","on-primary-fixed":"#002115","on-secondary-fixed":"#131b2e","surface-tint":"#006c4e","surface-container-lowest":"#ffffff","on-background":"#0b1c30","primary-fixed":"#97f5cc","error-container":"#ffdad6","surface-container-high":"#dce9ff","primary":"#005d42","surface-container-highest":"#d3e4fe","inverse-on-surface":"#eaf1ff","on-tertiary-fixed-variant":"#004c6e","secondary-container":"#dae2fd","surface":"#f8f9ff","surface-dim":"#cbdbf5","on-primary-container":"#9ffdd3","on-error-container":"#93000a","on-tertiary":"#ffffff","tertiary":"#00567d","primary-fixed-dim":"#7bd8b1","secondary":"#565e74","inverse-surface":"#213145","surface-container-low":"#eff4ff","error":"#ba1a1a","on-primary-fixed-variant":"#00513a","tertiary-fixed":"#c9e6ff","on-secondary":"#ffffff","on-tertiary-fixed":"#001e2f","surface-container":"#e5eeff","tertiary-container":"#0070a0","outline-variant":"#bdc9c1","surface-bright":"#f8f9ff","secondary-fixed":"#dae2fd","secondary-fixed-dim":"#bec6e0","on-tertiary-container":"#d7ecff","primary-container":"#047857","tertiary-fixed-dim":"#89ceff","surface-variant":"#d3e4fe"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-lg":"2rem","space-md":"0.75rem","space-lg":"1.25rem","space-xl":"2rem","margin-md":"1.5rem","gutter-lg":"1.5rem","margin":"1rem","space-xs":"0.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"display-lg":["Inter"],"body-sm":["Inter"],"data-mono":["Inter"],"display-lg-mobile":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"data-mono":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"display-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface text-on-surface font-body-md text-body-md"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="p-space-lg bg-surface-container flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Terminal POS</span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">Caja #04</span></div><div class="font-headline-sm text-headline-sm text-on-surface">Tienda #104</div><div class="font-body-sm text-body-sm text-on-surface-variant">Av. Providencia, Santiago</div></div><nav class="flex flex-col gap-space-xs p-space-sm" data-active-classes="bg-primary-container text-on-primary font-label-md"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard-general" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-md text-label-md flex-1">Dashboard General</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="punto-de-venta" href="#"><span class="material-symbols-outlined text-[20px]">point_of_sale</span><span class="font-label-md text-label-md flex-1">Punto de Venta (POS)</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inventario-central" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-md text-label-md flex-1">Inventario Central</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alertas-de-stock" href="#"><span class="material-symbols-outlined text-[20px]">warning</span><span class="font-label-md text-label-md flex-1">Alertas de Stock</span><span class="px-space-xs py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm">14</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl transition-colors bg-primary-container text-on-primary font-label-md" data-path="sincronizacion-offline" href="#"><span class="material-symbols-outlined text-[20px]">sync_saved_locally</span><span class="font-label-md text-label-md flex-1">Sincronización Offline</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">2 Pend.</span></a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col gap-space-xs"><div class="flex items-center justify-between text-on-surface"><span class="font-label-sm text-label-sm font-semibold flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary">database</span>Buffer Local</span><button class="text-primary hover:text-on-surface-variant" type="button"><span class="material-symbols-outlined text-[16px]">info</span></button></div><p class="font-body-sm text-body-sm text-on-surface-variant">2 transacciones en SQLite local</p></div><div class="flex items-center justify-between pt-space-xs"><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" data-path="soporte-ti" href="#"><span class="material-symbols-outlined text-[18px]">help</span>Soporte TI</a><a class="flex items-center gap-space-xs text-error hover:text-on-error-container font-label-sm text-label-sm" data-path="login" href="#"><span class="material-symbols-outlined text-[18px]">logout</span>Cerrar Sesión</a></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="AndinaConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCxILD-4PKg0mdhxdnQKhigioiW4ayCso40I_ASXI2cAmBp2dZDiut6oe_eODGFW-simxTXJGWHV1rYgo8Na152HzOdH462iIpjcS0T4YQoc1KcBzEOzE3a3rtMrZxp1lnL2xLu8zm9c0ca5g7DFoD20Z30m5NXsTQkc-DApXiOu9vsMu1hiqfKBl6Py--ax438aOU7YrBpxhnAoqn2Noc0MMt3PNpJRSfzy18VxmnR"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">AndinaConnect</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supermercados Andina S.A. | Sucursal Providencia #104</span></div></div><div class="flex items-center gap-space-md"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-[18px] text-on-surface-variant pointer-events-none">qr_code_scanner</span><input class="pl-8 pr-12 py-1 h-8 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] w-64" placeholder="Buscar producto / SKU (Ctrl+K)..." type="text"/><kbd class="absolute right-space-sm px-1 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">Ctrl+K</kbd></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span></span><span>Sistema En Línea • Sincronizado hace 1m</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">wifi</span><span>Modo Online / WiFi 5G</span></div><button class="relative p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-0 right-0 h-4 w-4 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center text-[10px]">3</span></button><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">storefront</span><span>Sucursal #104 - Av. Providencia</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEoxhcuRgRkIe-AhplsJvhVFqe0KKeDgwHroC1PVS2J8JGb7SNixXziWXa0WBlg4oC9wf-vo9kCtek2e049ygVK_aJTflv0lSWhlI2cOe2U06eQjAwxVgn_zia5B0FYbirIcSbhDClWy3CE52ugAwWl1mJmR8N925nq3MSdvXFdim_V64ls-WbLOOXaszckg4VeDfCo0ZyYounztsmQIUBu1khAQDRHha_wyGmIl8"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Carolina Soto</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supervisora de Tienda</span></div></div></div></header><main class="w-full pt-14 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Notice / Notification Banner -->
+<div class="w-full bg-primary-container text-on-primary px-space-lg py-space-md shadow-md flex items-center justify-between gap-space-md transition-all duration-300" id="sync-banner">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="h-9 w-9 rounded-full bg-surface-container-lowest/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px] text-on-primary">task_alt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-primary font-bold">Sincronización exitosa</span>
+<span class="px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">SII Conectado</span>
+<span class="font-label-sm text-label-sm opacity-80">• Folios 104-89172 al 104-89200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary/90 truncate">
+          28 transacciones sincronizadas con éxito con Casa Central y Servicio de Impuestos Internos (SII). Base de datos local actualizada.
+        </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="font-label-sm text-label-sm opacity-75 hidden md:inline">Hace 4 minutos</span>
+<button class="p-1 rounded-lg hover:bg-surface-container-lowest/20 text-on-primary transition-colors" onclick="document.getElementById('sync-banner').style.display='none'">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-lg max-w-[1440px] mx-auto w-full">
+<!-- Interactive Contingency Demo & Control Center -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-md">
+<div class="absolute -right-12 -top-12 w-64 h-64 bg-primary/5 rounded-full pointer-events-none blur-2xl"></div>
+<div class="absolute -left-12 -bottom-12 w-64 h-64 bg-secondary-container/30 rounded-full pointer-events-none blur-2xl"></div>
+<div class="relative z-10 flex flex-col gap-space-md">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[28px] text-primary">router</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Panel de Alta Disponibilidad</span>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Demo Sprint 1</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold">Simulador de Contingencia de Red</h1>
+</div>
+</div>
+<!-- Status Pill with dynamic switch -->
+<div class="flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container-high transition-colors" id="live-connection-badge">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" id="ping-indicator"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary" id="dot-indicator"></span>
+</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold" id="connection-status-text">● CONECTADO A CENTRAL ANDINA</span>
+</div>
+</div>
+<!-- Simulator Core Card with Switch -->
+<div class="rounded-xl bg-surface-container-low p-space-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="flex items-center gap-space-sm">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input class="sr-only peer" id="contingency-toggle" onchange="toggleNetworkMode(this.checked)" type="checkbox"/>
+<div class="w-14 h-7 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-error"></div>
+</label>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+                  Simular Pérdida de Conexión a Internet / Fallo Fibra Óptica
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="toggle-instruction">
+                  Haz click para inducir desconexión artificial y comprobar resiliencia SQLite.
+                </span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-xs">
+              Durante cortes de red, <strong class="text-on-surface font-semibold">AndinaConnect</strong> conmuta al motor local <strong class="text-primary font-semibold">SQLite v3.45</strong> en milisegundos. Las cajas continúan vendiendo sin interrupción y emitiendo boletas de contingencia autorizadas bajo normativa exenta SII.
+            </p>
+</div>
+<!-- Quick Actions & Manual Trigger -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full lg:w-auto shrink-0">
+<button class="flex items-center justify-center gap-space-sm px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary shadow-sm active:scale-[0.99] transition-all" id="btn-force-sync" onclick="triggerManualSync()">
+<span class="material-symbols-outlined text-[18px]" id="sync-icon">sync</span>
+<span id="sync-button-text">Forzar Sincronización Manual Inmediata</span>
+</button>
+<div class="hidden flex-col gap-1 w-full" id="sync-progress-bar-container">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Handshake SII / Reenviando buffer...</span>
+<span class="font-bold text-primary" id="sync-pct">0%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full transition-all duration-300 w-0" id="sync-progress-fill"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Telemetry & Diagnostic Health Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
+<!-- Card 1: Network Latency -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Latencia Central</span>
+<span class="material-symbols-outlined text-[18px]" id="icon-latency">speed</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg font-bold text-on-surface" id="val-latency">14</span>
+<span class="font-label-md text-label-md text-on-surface-variant" id="val-latency-unit">ms</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary flex items-center gap-1 font-medium" id="val-latency-sub">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Servidor Santiago DC1 OK
+              </p>
+</div>
+<div class="w-full bg-surface-container-high h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[15%]" id="bar-latency"></div>
+</div>
+</div>
+<!-- Card 2: SQLite Local Footprint -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Motor SQLite Local</span>
+<span class="material-symbols-outlined text-[18px]">storage</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg font-bold text-on-surface">4.2</span>
+<span class="font-label-md text-label-md text-on-surface-variant">MB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                4.820 SKUs precargados en caché
+              </p>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>WAL Mode: ACTIVO</span>
+<span class="text-primary font-semibold">Íntegro</span>
+</div>
+</div>
+<!-- Card 3: Pending Queue Count -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Cola de Salida</span>
+<span class="material-symbols-outlined text-[18px]">outgoing_mail</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg font-bold text-tertiary" id="val-pending-count">3</span>
+<span class="font-label-md text-label-md text-on-surface-variant">boletas</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                En buffer local sin confirmación SII
+              </p>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-tertiary font-semibold">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+<span>Reintento automático c/30s</span>
+</div>
+</div>
+<!-- Card 4: Pending Total Value -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Monto Acumulado Cola</span>
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg font-bold font-data-mono text-on-surface" id="val-pending-amount">$84.950</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Total asegurado en contingencia
+              </p>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Moneda: CLP</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-semibold">Exento Riesgo</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Offline Warning Notification (Conditional on offline state) -->
+<div class="hidden rounded-xl bg-error-container text-on-error-container p-space-md shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md" id="offline-alert-box">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-[28px] text-error">cloud_off</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-error">
+            ¡Atención Operativa! Canal WAN / Fibra Óptica Desconectado
+          </span>
+<p class="font-body-sm text-body-sm text-on-error-container">
+            El sistema se encuentra operando en aislamiento controlado. Las ventas se firman con el Certificado Digital SII Local y se almacenan cifradas en SQLite.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-1 rounded-full bg-error text-on-error font-label-sm text-label-sm font-semibold">
+          MODO OFFLINE SEGURO
+        </span>
+</div>
+</div>
+<!-- Pending Offline Transactions Table Section -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="h-8 w-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">pending_actions</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Ventas Pendientes de Sincronización</h2>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold" id="pending-counter-badge">3 en cola</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Boletas emitidas en terminales locales a la espera de confirmación y timbraje definitivo SII.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors" onclick="refreshQueue()">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Actualizar Cola</span>
+</button>
+</div>
+</div>
+<!-- Pending Grid/Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md font-semibold">Folio Local</th>
+<th class="py-space-sm px-space-md font-semibold">Hora de Venta</th>
+<th class="py-space-sm px-space-md font-semibold">Caja POS</th>
+<th class="py-space-sm px-space-md font-semibold">Cajero</th>
+<th class="py-space-sm px-space-md font-semibold text-right">Total CLP</th>
+<th class="py-space-sm px-space-md font-semibold text-center">Artículos</th>
+<th class="py-space-sm px-space-md font-semibold">Estado de Envío</th>
+<th class="py-space-sm px-space-md font-semibold text-center">Intentos</th>
+<th class="py-space-sm px-space-md font-semibold text-right">Acción</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="pending-table-body">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors" id="row-loc-1029">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#LOC-04-1029</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hash: c7a9e1...</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md text-on-surface">11:24 hrs</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hoy</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Caja 04</span>
+</td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                F. Morales
+              </td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                $24.890
+              </td>
+<td class="py-space-md px-space-md text-center">
+<span class="font-label-md text-label-md">4 items</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-secondary"></span>
+                  Pendiente - Guardado en SQLite
+                </span>
+</td>
+<td class="py-space-md px-space-md text-center font-data-mono text-data-mono">
+                0
+              </td>
+<td class="py-space-md px-space-md text-right">
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors" onclick="syncSingleItem('row-loc-1029', '104-89201')">
+                  Reintentar
+                </button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest" id="row-loc-1030">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#LOC-04-1030</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hash: bb42d0...</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md text-on-surface">11:27 hrs</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hoy</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Caja 04</span>
+</td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                F. Morales
+              </td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                $48.150
+              </td>
+<td class="py-space-md px-space-md text-center">
+<span class="font-label-md text-label-md">8 items</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-high text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="animate-spin material-symbols-outlined text-[14px]">progress_activity</span>
+                  Sincronizando... 60%
+                </span>
+</td>
+<td class="py-space-md px-space-md text-center font-data-mono text-data-mono">
+                1
+              </td>
+<td class="py-space-md px-space-md text-right">
+<button class="px-space-sm py-1 rounded bg-surface-container opacity-50 text-secondary font-label-sm text-label-sm cursor-not-allowed" disabled="">
+                  En progreso
+                </button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors" id="row-loc-0891">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#LOC-02-0891</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hash: a19fe8...</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md text-on-surface">11:30 hrs</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Hoy</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Caja 02</span>
+</td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                M. González
+              </td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                $11.910
+              </td>
+<td class="py-space-md px-space-md text-center">
+<span class="font-label-md text-label-md">2 items</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-secondary"></span>
+                  Pendiente - Guardado en SQLite
+                </span>
+</td>
+<td class="py-space-md px-space-md text-center font-data-mono text-data-mono">
+                0
+              </td>
+<td class="py-space-md px-space-md text-right">
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors" onclick="syncSingleItem('row-loc-0891', '104-89202')">
+                  Reintentar
+                </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Dual Layout: History of Synced Sales & Contingency Protocol -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- History of Synced Sales (8 Cols) -->
+<div class="lg:col-span-8 rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="h-8 w-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">cloud_done</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Ventas Sincronizadas Recientemente</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Últimas transacciones conciliadas con Folio y Timbre SII autorizado.
+              </p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Mostrando últimas 3 de 28</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md font-semibold">Folio SII Oficial</th>
+<th class="py-space-sm px-space-md font-semibold">Folio Local</th>
+<th class="py-space-sm px-space-md font-semibold">Fecha / Hora Sync</th>
+<th class="py-space-sm px-space-md font-semibold text-right">Total CLP</th>
+<th class="py-space-sm px-space-md font-semibold">Estado</th>
+<th class="py-space-sm px-space-md font-semibold">Cód. Autorización SII</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="synced-table-body">
+<!-- Item 1 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-primary">#104-89198</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Boleta Electrónica</span>
+</td>
+<td class="py-space-md px-space-md font-data-mono text-data-mono text-on-surface-variant">
+                  #LOC-04-1026
+                </td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                  11:12 hrs
+                  <span class="block font-label-sm text-label-sm text-secondary">Hace 12 min</span>
+</td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                  $18.400
+                </td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span>
+                    Completado
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono bg-surface-container-high px-space-xs py-0.5 rounded text-on-surface text-[12px]">
+                    AUT-772910-CL
+                  </span>
+</td>
+</tr>
+<!-- Item 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-primary">#104-89199</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Boleta Electrónica</span>
+</td>
+<td class="py-space-md px-space-md font-data-mono text-data-mono text-on-surface-variant">
+                  #LOC-04-1027
+                </td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                  11:09 hrs
+                  <span class="block font-label-sm text-label-sm text-secondary">Hace 15 min</span>
+</td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                  $54.200
+                </td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span>
+                    Completado
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono bg-surface-container-high px-space-xs py-0.5 rounded text-on-surface text-[12px]">
+                    AUT-772911-CL
+                  </span>
+</td>
+</tr>
+<!-- Item 3 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono font-bold text-primary">#104-89200</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Boleta Electrónica</span>
+</td>
+<td class="py-space-md px-space-md font-data-mono text-data-mono text-on-surface-variant">
+                  #LOC-04-1028
+                </td>
+<td class="py-space-md px-space-md font-label-md text-label-md">
+                  11:06 hrs
+                  <span class="block font-label-sm text-label-sm text-secondary">Hace 18 min</span>
+</td>
+<td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+                  $9.990
+                </td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span>
+                    Completado
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-data-mono text-data-mono bg-surface-container-high px-space-xs py-0.5 rounded text-on-surface text-[12px]">
+                    AUT-772912-CL
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Contingency Protocol for Supervisors (4 Cols) -->
+<div class="lg:col-span-4 rounded-xl bg-surface-container-low p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[24px] text-tertiary">shield</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Protocolo para Supervisores
+            </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Instructivo de actuación en caso de corte masivo de telecomunicaciones en sala de ventas.
+          </p>
+<!-- Step by Step List -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<!-- Step 1 -->
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest shadow-sm">
+<span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">1</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Mantener terminales encendidos</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  No apagar ni suspender las cajas POS. La persistencia en disco SQLite retiene los comprobantes de forma atómica.
+                </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest shadow-sm">
+<span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm font-bold">2</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">No reiniciar router de sucursal</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Evitar reinicios mientras exista cola activa sin sincronizar. El túnel VPN intentará reconexión automática.
+                </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest shadow-sm">
+<span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">3</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Conmutación 4G transparente</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  La sincronización se reactiva automáticamente al restablecer el enlace de fibra o conmutar al módem 4G LTE de respaldo.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Helpdesk & Cert Info -->
+<div class="rounded-lg bg-surface-container-lowest p-space-sm shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">verified_user</span>
+<span>Cert SII: <strong>Válido (Expira Nov 2026)</strong></span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold cursor-pointer hover:underline">
+            Anexo 4040 Mesa TI
+          </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let isOfflineMode = false;
+  let isSyncing = false;
+
+  function toggleNetworkMode(checked) {
+    isOfflineMode = checked;
+    const badge = document.getElementById('live-connection-badge');
+    const text = document.getElementById('connection-status-text');
+    const ping = document.getElementById('ping-indicator');
+    const dot = document.getElementById('dot-indicator');
+    const alertBox = document.getElementById('offline-alert-box');
+    const latencyVal = document.getElementById('val-latency');
+    const latencyUnit = document.getElementById('val-latency-unit');
+    const latencySub = document.getElementById('val-latency-sub');
+    const latencyBar = document.getElementById('bar-latency');
+    const latencyIcon = document.getElementById('icon-latency');
+    const toggleInstr = document.getElementById('toggle-instruction');
+
+    if (isOfflineMode) {
+      // Enter Offline Contingency
+      badge.classList.remove('bg-surface-container-high');
+      badge.classList.add('bg-error-container');
+      text.classList.remove('text-primary');
+      text.classList.add('text-error');
+      text.textContent = '● MODO OFFLINE ACTIVO (Transacciones en cola local)';
+
+      ping.classList.remove('bg-primary');
+      ping.classList.add('bg-error');
+      dot.classList.remove('bg-primary');
+      dot.classList.add('bg-error');
+
+      alertBox.classList.remove('hidden');
+      alertBox.classList.add('flex');
+
+      latencyVal.textContent = '---';
+      latencyUnit.textContent = '';
+      latencySub.innerHTML = '<span class="material-symbols-outlined text-[14px] text-error">cancel</span> Desconectado de Central';
+      latencyBar.className = 'bg-error h-full w-[100%]';
+      latencyIcon.className = 'material-symbols-outlined text-[18px] text-error';
+
+      toggleInstr.textContent = 'Modo contingencia en curso: Enlace cortado. Guardando en SQLite local.';
+      toggleInstr.classList.add('text-error', 'font-semibold');
+    } else {
+      // Return to Online Mode
+      badge.classList.remove('bg-error-container');
+      badge.classList.add('bg-surface-container-high');
+      text.classList.remove('text-error');
+      text.classList.add('text-primary');
+      text.textContent = '● CONECTADO A CENTRAL ANDINA';
+
+      ping.classList.remove('bg-error');
+      ping.classList.add('bg-primary');
+      dot.classList.remove('bg-error');
+      dot.classList.add('bg-primary');
+
+      alertBox.classList.add('hidden');
+      alertBox.classList.remove('flex');
+
+      latencyVal.textContent = '14';
+      latencyUnit.textContent = 'ms';
+      latencySub.innerHTML = '<span class="material-symbols-outlined text-[14px]">check_circle</span> Servidor Santiago DC1 OK';
+      latencyBar.className = 'bg-primary h-full w-[15%]';
+      latencyIcon.className = 'material-symbols-outlined text-[18px] text-primary';
+
+      toggleInstr.textContent = 'Haz click para inducir desconexión artificial y comprobar resiliencia SQLite.';
+      toggleInstr.classList.remove('text-error', 'font-semibold');
+    }
+  }
+
+  function triggerManualSync() {
+    if (isSyncing) return;
+    if (isOfflineMode) {
+      alert("No se puede sincronizar con la nube central mientras la contingencia 'Desconexión de Red' esté activada. Por favor, desmarca el toggle simulador primero.");
+      return;
+    }
+
+    isSyncing = true;
+    const btnText = document.getElementById('sync-button-text');
+    const syncIcon = document.getElementById('sync-icon');
+    const progressContainer = document.getElementById('sync-progress-bar-container');
+    const progressFill = document.getElementById('sync-progress-fill');
+    const progressPct = document.getElementById('sync-pct');
+
+    btnText.textContent = 'Sincronizando con SII...';
+    syncIcon.classList.add('animate-spin');
+    progressContainer.classList.remove('hidden');
+    progressContainer.classList.add('flex');
+
+    let currentPct = 10;
+    progressFill.style.width = currentPct + '%';
+    progressPct.textContent = currentPct + '%';
+
+    const interval = setInterval(() => {
+      currentPct += 20;
+      if (currentPct > 100) currentPct = 100;
+      progressFill.style.width = currentPct + '%';
+      progressPct.textContent = currentPct + '%';
+
+      if (currentPct >= 100) {
+        clearInterval(interval);
+        setTimeout(() => {
+          // Finish Sync
+          isSyncing = false;
+          btnText.textContent = 'Forzar Sincronización Manual Inmediata';
+          syncIcon.classList.remove('animate-spin');
+          progressContainer.classList.add('hidden');
+          progressContainer.classList.remove('flex');
+
+          // Process the items
+          flushAllPending();
+
+          // Show Notification
+          const banner = document.getElementById('sync-banner');
+          banner.style.display = 'flex';
+        }, 500);
+      }
+    }, 250);
+  }
+
+  function flushAllPending() {
+    const tableBody = document.getElementById('pending-table-body');
+    const rows = tableBody.querySelectorAll('tr');
+
+    rows.forEach((row, index) => {
+      const folio = '104-8920' + (1 + index);
+      const totalText = row.querySelector('.font-data-mono.font-bold').textContent.trim();
+      const localFolio = row.querySelector('.font-data-mono').textContent.trim();
+
+      addSyncedRow(folio, localFolio, totalText, 'AUT-7729' + (13 + index) + '-CL');
+      row.remove();
+    });
+
+    // Update Counters
+    document.getElementById('val-pending-count').textContent = '0';
+    document.getElementById('val-pending-amount').textContent = '$0';
+    document.getElementById('pending-counter-badge').textContent = '0 en cola';
+  }
+
+  function syncSingleItem(rowId, newFolioSII) {
+    if (isOfflineMode) {
+      alert("Enlace desconectado. Vuelve a habilitar la red en el simulador para timbrar con el SII.");
+      return;
+    }
+
+    const row = document.getElementById(rowId);
+    if (!row) return;
+
+    const totalText = row.querySelector('.font-data-mono.font-bold').textContent.trim();
+    const localFolio = row.querySelector('.font-data-mono').textContent.trim();
+
+    // Visual removal animation
+    row.style.opacity = '0.3';
+    setTimeout(() => {
+      row.remove();
+      addSyncedRow(newFolioSII, localFolio, totalText, 'AUT-' + Math.floor(100000 + Math.random() * 900000) + '-CL');
+      
+      // Update counters
+      const remaining = document.getElementById('pending-table-body').querySelectorAll('tr').length;
+      document.getElementById('val-pending-count').textContent = remaining;
+      document.getElementById('pending-counter-badge').textContent = remaining + ' en cola';
+      if (remaining === 0) {
+        document.getElementById('val-pending-amount').textContent = '$0';
+      }
+    }, 400);
+  }
+
+  function addSyncedRow(folioSII, folioLocal, totalCLP, authCode) {
+    const syncedBody = document.getElementById('synced-table-body');
+    const tr = document.createElement('tr');
+    tr.className = 'hover:bg-surface-container-low transition-colors bg-primary-fixed/20';
+    tr.innerHTML = `
+      <td class="py-space-md px-space-md">
+        <span class="font-data-mono text-data-mono font-bold text-primary">#${folioSII}</span>
+        <span class="block font-label-sm text-label-sm text-on-surface-variant">Boleta Electrónica</span>
+      </td>
+      <td class="py-space-md px-space-md font-data-mono text-data-mono text-on-surface-variant">
+        ${folioLocal}
+      </td>
+      <td class="py-space-md px-space-md font-label-md text-label-md">
+        Ahora
+        <span class="block font-label-sm text-label-sm text-primary font-semibold">Recién sincronizado</span>
+      </td>
+      <td class="py-space-md px-space-md text-right font-data-mono text-data-mono font-bold text-on-surface">
+        ${totalCLP}
+      </td>
+      <td class="py-space-md px-space-md">
+        <span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+          <span class="material-symbols-outlined text-[14px]">check</span>
+          Completado
+        </span>
+      </td>
+      <td class="py-space-md px-space-md">
+        <span class="font-data-mono text-data-mono bg-surface-container-high px-space-xs py-0.5 rounded text-on-surface text-[12px]">
+          ${authCode}
+        </span>
+      </td>
+    `;
+    syncedBody.insertBefore(tr, syncedBody.firstChild);
+  }
+
+  function refreshQueue() {
+    const badge = document.getElementById('pending-counter-badge');
+    badge.classList.add('animate-pulse');
+    setTimeout(() => {
+      badge.classList.remove('animate-pulse');
+    }, 600);
+  }
+</script></main></div></body></html>

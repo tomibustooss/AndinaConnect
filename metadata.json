@@ -1,0 +1,6 @@
+{
+  "name": "AndinaConnect POS & Inventario",
+  "description": "Plataforma centralizada de operaciones omnicanal, punto de venta POS, inventario en tiempo real y contingencia offline para Supermercados Andina S.A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

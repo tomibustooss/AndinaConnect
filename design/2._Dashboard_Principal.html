@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#3e4943","on-primary":"#ffffff","on-secondary-fixed-variant":"#3f465c","inverse-primary":"#7bd8b1","on-error":"#ffffff","outline":"#6e7a73","on-secondary-container":"#5c647a","background":"#f8f9ff","on-surface":"#0b1c30","on-primary-fixed":"#002115","on-secondary-fixed":"#131b2e","surface-tint":"#006c4e","surface-container-lowest":"#ffffff","on-background":"#0b1c30","primary-fixed":"#97f5cc","error-container":"#ffdad6","surface-container-high":"#dce9ff","primary":"#005d42","surface-container-highest":"#d3e4fe","inverse-on-surface":"#eaf1ff","on-tertiary-fixed-variant":"#004c6e","secondary-container":"#dae2fd","surface":"#f8f9ff","surface-dim":"#cbdbf5","on-primary-container":"#9ffdd3","on-error-container":"#93000a","on-tertiary":"#ffffff","tertiary":"#00567d","primary-fixed-dim":"#7bd8b1","secondary":"#565e74","inverse-surface":"#213145","surface-container-low":"#eff4ff","error":"#ba1a1a","on-primary-fixed-variant":"#00513a","tertiary-fixed":"#c9e6ff","on-secondary":"#ffffff","on-tertiary-fixed":"#001e2f","surface-container":"#e5eeff","tertiary-container":"#0070a0","outline-variant":"#bdc9c1","surface-bright":"#f8f9ff","secondary-fixed":"#dae2fd","secondary-fixed-dim":"#bec6e0","on-tertiary-container":"#d7ecff","primary-container":"#047857","tertiary-fixed-dim":"#89ceff","surface-variant":"#d3e4fe"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-lg":"2rem","space-md":"0.75rem","space-lg":"1.25rem","space-xl":"2rem","margin-md":"1.5rem","gutter-lg":"1.5rem","margin":"1rem","space-xs":"0.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"display-lg":["Inter"],"body-sm":["Inter"],"data-mono":["Inter"],"display-lg-mobile":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"data-mono":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"display-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface text-on-surface font-body-md text-body-md"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="p-space-lg bg-surface-container flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Terminal POS</span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">Caja #04</span></div><div class="font-headline-sm text-headline-sm text-on-surface">Tienda #104</div><div class="font-body-sm text-body-sm text-on-surface-variant">Av. Providencia, Santiago</div></div><nav class="flex flex-col gap-space-xs p-space-sm" data-active-classes="bg-primary-container text-on-primary font-label-md"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl transition-colors bg-primary-container text-on-primary font-label-md" data-path="dashboard-general" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-md text-label-md flex-1">Dashboard General</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="punto-de-venta" href="#"><span class="material-symbols-outlined text-[20px]">point_of_sale</span><span class="font-label-md text-label-md flex-1">Punto de Venta (POS)</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inventario-central" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-md text-label-md flex-1">Inventario Central</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alertas-de-stock" href="#"><span class="material-symbols-outlined text-[20px]">warning</span><span class="font-label-md text-label-md flex-1">Alertas de Stock</span><span class="px-space-xs py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm">14</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sincronizacion-offline" href="#"><span class="material-symbols-outlined text-[20px]">sync_saved_locally</span><span class="font-label-md text-label-md flex-1">Sincronización Offline</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">2 Pend.</span></a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col gap-space-xs"><div class="flex items-center justify-between text-on-surface"><span class="font-label-sm text-label-sm font-semibold flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary">database</span>Buffer Local</span><button class="text-primary hover:text-on-surface-variant" type="button"><span class="material-symbols-outlined text-[16px]">info</span></button></div><p class="font-body-sm text-body-sm text-on-surface-variant">2 transacciones en SQLite local</p></div><div class="flex items-center justify-between pt-space-xs"><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" data-path="soporte-ti" href="#"><span class="material-symbols-outlined text-[18px]">help</span>Soporte TI</a><a class="flex items-center gap-space-xs text-error hover:text-on-error-container font-label-sm text-label-sm" data-path="login" href="#"><span class="material-symbols-outlined text-[18px]">logout</span>Cerrar Sesión</a></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="AndinaConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCxILD-4PKg0mdhxdnQKhigioiW4ayCso40I_ASXI2cAmBp2dZDiut6oe_eODGFW-simxTXJGWHV1rYgo8Na152HzOdH462iIpjcS0T4YQoc1KcBzEOzE3a3rtMrZxp1lnL2xLu8zm9c0ca5g7DFoD20Z30m5NXsTQkc-DApXiOu9vsMu1hiqfKBl6Py--ax438aOU7YrBpxhnAoqn2Noc0MMt3PNpJRSfzy18VxmnR"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">AndinaConnect</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supermercados Andina S.A. | Sucursal Providencia #104</span></div></div><div class="flex items-center gap-space-md"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-[18px] text-on-surface-variant pointer-events-none">qr_code_scanner</span><input class="pl-8 pr-12 py-1 h-8 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] w-64" placeholder="Buscar producto / SKU (Ctrl+K)..." type="text"/><kbd class="absolute right-space-sm px-1 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">Ctrl+K</kbd></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span></span><span>Sistema En Línea • Sincronizado hace 1m</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">wifi</span><span>Modo Online / WiFi 5G</span></div><button class="relative p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-0 right-0 h-4 w-4 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center text-[10px]">3</span></button><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">storefront</span><span>Sucursal #104 - Av. Providencia</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEoxhcuRgRkIe-AhplsJvhVFqe0KKeDgwHroC1PVS2J8JGb7SNixXziWXa0WBlg4oC9wf-vo9kCtek2e049ygVK_aJTflv0lSWhlI2cOe2U06eQjAwxVgn_zia5B0FYbirIcSbhDClWy3CE52ugAwWl1mJmR8N925nq3MSdvXFdim_V64ls-WbLOOXaszckg4VeDfCo0ZyYounztsmQIUBu1khAQDRHha_wyGmIl8"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Carolina Soto</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supervisora de Tienda</span></div></div></div></header><main class="w-full pt-14 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-space-lg py-space-md flex flex-col gap-space-lg">
+<!-- BANNER OPERATIVO Y BIENVENIDA -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-headline-md text-headline-md text-on-surface">Buen día, Carolina Soto</span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+            Turno Mañana (Cajas 01 a 08 operativas)
+          </span>
+</div>
+<div class="flex items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm flex-wrap">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">cloud_done</span>
+<span>Conectividad Central: <strong class="text-on-surface font-label-md text-label-md">Online</strong> (Latencia 18ms • Datacenter Pudahuel)</span>
+</div>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-tertiary">history_toggle_off</span>
+<span>Última sync automática: <span class="font-data-mono text-data-mono text-on-surface">hace 4 min</span></span>
+</div>
+</div>
+</div>
+<!-- SELECTOR DE PERÍODO & CONTROLES -->
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-xl shadow-sm self-start lg:self-auto">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary shadow-sm font-label-md text-label-md flex items-center gap-space-xs" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          Hoy (Tiempo Real)
+        </button>
+<button class="px-space-md py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container font-label-md text-label-md transition-colors" type="button">
+          Ayer
+        </button>
+<button class="px-space-md py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container font-label-md text-label-md transition-colors" type="button">
+          Esta Semana
+        </button>
+</div>
+</section>
+<!-- 4 TARJETAS KPI PRINCIPALES -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- KPI 1: VENTAS -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Total Ventas del Día</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+</div>
+<div>
+<div class="font-display-lg text-display-lg text-on-surface font-data-mono">$18.450.290 <span class="text-label-md font-label-md text-secondary">CLP</span></div>
+<div class="flex items-center gap-space-xs mt-space-xs">
+<span class="inline-flex items-center gap-0.5 px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+              +14.2%
+            </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">vs ayer • 1.240 transacc.</span>
+</div>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<!-- KPI 2: PRODUCTOS REGISTRADOS -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Catálogo Registrado</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">shelves</span>
+</div>
+</div>
+<div>
+<div class="font-display-lg text-display-lg text-on-surface font-data-mono">14.850 <span class="text-label-md font-label-md text-secondary">SKUs</span></div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+              12.190 en sala
+            </span>
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+              2.660 bodega
+            </span>
+</div>
+</div>
+<div class="flex w-full h-1 rounded-full overflow-hidden bg-surface-container">
+<div class="bg-primary-container h-full" style="width: 82%;"></div>
+<div class="bg-secondary h-full" style="width: 18%;"></div>
+</div>
+</div>
+<!-- KPI 3: STOCK CRÍTICO -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Stock Crítico en Sala</span>
+<div class="w-8 h-8 rounded-lg bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[20px]">warning_amber</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-error font-data-mono">18</span>
+<span class="font-headline-sm text-headline-sm text-secondary">SKUs</span>
+<span class="px-space-xs py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">Atención</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+            3 productos sin reposición desde hace 48h
+          </div>
+</div>
+<a class="inline-flex items-center justify-between text-primary hover:text-on-primary-fixed-variant font-label-md text-label-md py-1" href="#">
+<span>Ver alertas de reposición</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- KPI 4: SYNC OFFLINE -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Pendientes de Sync</span>
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">sync_saved_locally</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-tertiary font-data-mono">3</span>
+<span class="font-headline-sm text-headline-sm text-secondary">transacc.</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs flex items-center justify-between">
+<span>Retenido en POS:</span>
+<strong class="font-data-mono text-data-mono text-on-surface">$84.950 CLP</strong>
+</div>
+</div>
+<button class="w-full py-1.5 px-space-sm rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors shadow-sm" id="btn-sync-trigger" type="button">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+<span>Sincronizar ahora</span>
+</button>
+</div>
+</section>
+<!-- SECCIÓN GRÁFICAS DE VENTA Y CATEGORÍAS -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- GRÁFICO HORARIO DE VENTAS -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Curva de Flujo de Venta Diaria</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Picos de facturación por hora vs. promedio histórico sucursal (08:00 - 20:00 hrs)</p>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+              Hoy (Real)
+            </span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-1 bg-outline-variant rounded"></span>
+              Promedio
+            </span>
+</div>
+</div>
+<!-- SVG CHART COMPACTO -->
+<div class="w-full h-48 py-space-xs">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 700 160">
+<defs>
+<lineargradient id="salesGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#047857" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#047857" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Lines -->
+<line stroke="#eff4ff" stroke-width="1.5" x1="0" x2="700" y1="30" y2="30"></line>
+<line stroke="#eff4ff" stroke-width="1.5" x1="0" x2="700" y1="75" y2="75"></line>
+<line stroke="#eff4ff" stroke-width="1.5" x1="0" x2="700" y1="120" y2="120"></line>
+<!-- Reference baseline curve (Average) -->
+<path d="M 0,135 Q 120,110 240,95 T 480,75 T 700,55" fill="none" stroke="#bdc9c1" stroke-dasharray="4 4" stroke-width="2"></path>
+<!-- Real-time Area -->
+<path d="M 0,140 C 60,135 100,105 160,95 C 220,85 270,115 330,60 C 390,20 440,75 510,40 C 570,15 630,30 700,20 L 700,150 L 0,150 Z" fill="url(#salesGrad)"></path>
+<!-- Real-time Line -->
+<path d="M 0,140 C 60,135 100,105 160,95 C 220,85 270,115 330,60 C 390,20 440,75 510,40 C 570,15 630,30 700,20" fill="none" stroke="#005d42" stroke-linecap="round" stroke-width="3"></path>
+<!-- Peak point marker -->
+<circle cx="330" cy="60" fill="#ffffff" r="4.5" stroke="#005d42" stroke-width="3"></circle>
+<circle cx="510" cy="40" fill="#ffffff" r="4.5" stroke="#005d42" stroke-width="3"></circle>
+</svg>
+</div>
+<div class="grid grid-cols-7 text-center font-label-sm text-label-sm text-on-surface-variant pt-space-xs border-none">
+<span>08:00</span>
+<span>10:00</span>
+<span>12:00</span>
+<span class="text-primary font-semibold">14:00 (Peak 1)</span>
+<span>16:00</span>
+<span class="text-primary font-semibold">18:00 (Peak 2)</span>
+<span>20:00</span>
+</div>
+</div>
+<!-- DISTRIBUCIÓN POR CATEGORÍA -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Ventas por Categoría</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Composición de facturación del día</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">pie_chart</span>
+</div>
+<div class="flex items-center justify-center my-space-sm">
+<div class="relative w-36 h-36 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 36 36">
+<!-- Background Ring -->
+<circle cx="18" cy="18" fill="none" r="14" stroke="#eff4ff" stroke-width="4.5"></circle>
+<!-- Lácteos (32%) -->
+<circle cx="18" cy="18" fill="none" r="14" stroke="#005d42" stroke-dasharray="28.15 100" stroke-dashoffset="0" stroke-width="4.5"></circle>
+<!-- Abarrotes (28%) -->
+<circle cx="18" cy="18" fill="none" r="14" stroke="#0070a0" stroke-dasharray="24.63 100" stroke-dashoffset="-28.15" stroke-width="4.5"></circle>
+<!-- Carnicería (22%) -->
+<circle cx="18" cy="18" fill="none" r="14" stroke="#565e74" stroke-dasharray="19.35 100" stroke-dashoffset="-52.78" stroke-width="4.5"></circle>
+<!-- Panadería (18%) -->
+<circle cx="18" cy="18" fill="none" r="14" stroke="#7bd8b1" stroke-dasharray="15.83 100" stroke-dashoffset="-72.13" stroke-width="4.5"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Top Grupo</span>
+<span class="font-headline-sm text-headline-sm text-primary">Lácteos</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+<div class="flex items-center justify-between p-1 rounded hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="text-on-surface">Lácteos & Frescos</span>
+</div>
+<span class="font-data-mono text-data-mono text-on-surface font-semibold">32% <span class="text-secondary font-normal">($5.90M)</span></span>
+</div>
+<div class="flex items-center justify-between p-1 rounded hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span>
+<span class="text-on-surface">Abarrotes</span>
+</div>
+<span class="font-data-mono text-data-mono text-on-surface font-semibold">28% <span class="text-secondary font-normal">($5.16M)</span></span>
+</div>
+<div class="flex items-center justify-between p-1 rounded hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface">Carnicería & Embutidos</span>
+</div>
+<span class="font-data-mono text-data-mono text-on-surface font-semibold">22% <span class="text-secondary font-normal">($4.05M)</span></span>
+</div>
+<div class="flex items-center justify-between p-1 rounded hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed-dim"></span>
+<span class="text-on-surface">Panadería & Pastelería</span>
+</div>
+<span class="font-data-mono text-data-mono text-on-surface font-semibold">18% <span class="text-secondary font-normal">($3.32M)</span></span>
+</div>
+</div>
+</div>
+</section>
+<!-- FILA DUAL: TRANSACCIONES EN TIEMPO REAL + ALERTAS DE BODEGA -->
+<section class="grid grid-cols-1 xl:grid-cols-3 gap-space-md items-start">
+<!-- TABLA: ÚLTIMAS TRANSACCIONES (2 COLS) -->
+<div class="xl:col-span-2 bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-space-xs">
+<span>Últimas Transacciones en Tienda</span>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm">Live Feed</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Monitoreo fiscal directo con SII & buffer de resguardo local</p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-low text-secondary hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+              Filtrar
+            </button>
+<button class="px-space-sm py-1 rounded bg-surface-container-low text-secondary hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+              CSV
+            </button>
+</div>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-space-sm rounded-l-lg">Folio / Documento</th>
+<th class="py-2.5 px-space-sm">Hora</th>
+<th class="py-2.5 px-space-sm">Caja / Operador</th>
+<th class="py-2.5 px-space-sm">Medio Pago</th>
+<th class="py-2.5 px-space-sm text-right">Total CLP</th>
+<th class="py-2.5 px-space-sm text-center rounded-r-lg">Estado Sync</th>
+</tr>
+</thead>
+<tbody class="divide-none font-body-sm text-body-sm">
+<!-- Item 1 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-semibold text-on-surface">#104-89201</span>
+<span class="font-label-sm text-label-sm text-secondary">Boleta Electrónica</span>
+</div>
+</td>
+<td class="py-3 px-space-sm text-on-surface-variant font-data-mono">11:42:18</td>
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Caja 03</span>
+<span class="font-label-sm text-label-sm text-secondary">M. Navarrete</span>
+</div>
+</td>
+<td class="py-3 px-space-sm">
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">credit_card</span>
+                    Transbank Débito
+                  </span>
+</td>
+<td class="py-3 px-space-sm text-right font-data-mono text-data-mono font-semibold text-on-surface">
+                  $34.990
+                </td>
+<td class="py-3 px-space-sm text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                    Sincronizada (SII)
+                  </span>
+</td>
+</tr>
+<!-- Item 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-semibold text-on-surface">#104-89202</span>
+<span class="font-label-sm text-label-sm text-secondary">Boleta Electrónica</span>
+</div>
+</td>
+<td class="py-3 px-space-sm text-on-surface-variant font-data-mono">11:41:05</td>
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Caja 01</span>
+<span class="font-label-sm text-label-sm text-secondary">D. Carvajal</span>
+</div>
+</td>
+<td class="py-3 px-space-sm">
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">attach_money</span>
+                    Efectivo
+                  </span>
+</td>
+<td class="py-3 px-space-sm text-right font-data-mono text-data-mono font-semibold text-on-surface">
+                  $12.450
+                </td>
+<td class="py-3 px-space-sm text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                    Sincronizada (SII)
+                  </span>
+</td>
+</tr>
+<!-- Item 3: OFFLINE PENDIENTE -->
+<tr class="hover:bg-surface-container-low transition-colors bg-secondary-container/20">
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-semibold text-on-surface">#104-89203</span>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">Factura 33 (SII Local)</span>
+</div>
+</td>
+<td class="py-3 px-space-sm text-on-surface-variant font-data-mono">11:39:50</td>
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Caja 04</span>
+<span class="font-label-sm text-label-sm text-secondary">R. Valenzuela</span>
+</div>
+</td>
+<td class="py-3 px-space-sm">
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-container">credit_card</span>
+                    Crédito Cuotas
+                  </span>
+</td>
+<td class="py-3 px-space-sm text-right font-data-mono text-data-mono font-semibold text-on-surface">
+                  $68.200
+                </td>
+<td class="py-3 px-space-sm text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">save</span>
+                    Pendiente Local
+                  </span>
+</td>
+</tr>
+<!-- Item 4 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-semibold text-on-surface">#104-89200</span>
+<span class="font-label-sm text-label-sm text-secondary">Boleta Electrónica</span>
+</div>
+</td>
+<td class="py-3 px-space-sm text-on-surface-variant font-data-mono">11:37:12</td>
+<td class="py-3 px-space-sm">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Caja 07</span>
+<span class="font-label-sm text-label-sm text-secondary">J. Morales</span>
+</div>
+</td>
+<td class="py-3 px-space-sm">
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">credit_card</span>
+                    Transbank Débito
+                  </span>
+</td>
+<td class="py-3 px-space-sm text-right font-data-mono text-data-mono font-semibold text-on-surface">
+                  $4.300
+                </td>
+<td class="py-3 px-space-sm text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                    Sincronizada (SII)
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span>Mostrando 4 de 1.240 ventas hoy</span>
+<a class="text-primary hover:text-on-primary-fixed-variant font-label-md text-label-md flex items-center gap-1" href="#">
+<span>Ver registro completo de auditoría</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- WIDGET: ALERTAS INMEDIATAS DE BODEGA -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[22px]">production_quantity_limits</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Alertas de Bodega</h3>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-error text-on-error font-label-sm text-label-sm font-semibold">Crítico</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Productos con stock inferior al umbral de seguridad para el turno actual:
+        </p>
+<div class="flex flex-col gap-space-sm">
+<!-- Item Alerta 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Mantequilla Colun 250g</span>
+<span class="px-space-xs py-0.5 rounded bg-error-container text-on-error-container font-data-mono text-[11px] font-bold">4 unid</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>SKU: 78012345601</span>
+<span>Mínimo bodega: <strong class="text-on-surface">25</strong></span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 16%;"></div>
+</div>
+</div>
+<!-- Item Alerta 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Leche Soprole Entera 1L</span>
+<span class="px-space-xs py-0.5 rounded bg-error-container text-on-error-container font-data-mono text-[11px] font-bold">8 unid</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>SKU: 78021009841</span>
+<span>Mínimo bodega: <strong class="text-on-surface">40</strong></span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 20%;"></div>
+</div>
+</div>
+<!-- Item Alerta 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Arroz Tucapel G2 1kg</span>
+<span class="px-space-xs py-0.5 rounded bg-error-container text-on-error-container font-data-mono text-[11px] font-bold">6 unid</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>SKU: 78044238910</span>
+<span>Mínimo bodega: <strong class="text-on-surface">30</strong></span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 20%;"></div>
+</div>
+</div>
+</div>
+<button class="w-full py-2 px-space-sm rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span>Solicitar Transferencia de Bodega Central</span>
+</button>
+</div>
+</section>
+<!-- FOOTER METADATA BAR -->
+<div class="py-space-sm flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-body-sm text-body-sm border-t-0">
+<span>AndinaConnect POS Enterprise v4.8.2 • Licencia Activa Supermercados Andina S.A.</span>
+<span class="font-data-mono">Estación POS-SCL-104 • SQLite v3.42 Buffer OK</span>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for instantaneous tactile feedback on POS sync
+  const syncBtn = document.getElementById('btn-sync-trigger');
+  if (syncBtn) {
+    syncBtn.addEventListener('click', function() {
+      const originalHtml = this.innerHTML;
+      this.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">refresh</span><span>Sincronizando con SII...</span>';
+      this.classList.add('opacity-75');
+      setTimeout(() => {
+        this.innerHTML = '<span class="material-symbols-outlined text-[16px]">check_circle</span><span>¡3 Boletas Sincronizadas!</span>';
+        this.classList.remove('opacity-75', 'bg-primary-container');
+        this.classList.add('bg-primary');
+        setTimeout(() => {
+          this.innerHTML = originalHtml;
+          this.classList.remove('bg-primary');
+          this.classList.add('bg-primary-container');
+        }, 3000);
+      }, 900);
+    });
+  }
+</script></main></div></body></html>

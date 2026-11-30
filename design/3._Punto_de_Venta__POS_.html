@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#3e4943","on-primary":"#ffffff","on-secondary-fixed-variant":"#3f465c","inverse-primary":"#7bd8b1","on-error":"#ffffff","outline":"#6e7a73","on-secondary-container":"#5c647a","background":"#f8f9ff","on-surface":"#0b1c30","on-primary-fixed":"#002115","on-secondary-fixed":"#131b2e","surface-tint":"#006c4e","surface-container-lowest":"#ffffff","on-background":"#0b1c30","primary-fixed":"#97f5cc","error-container":"#ffdad6","surface-container-high":"#dce9ff","primary":"#005d42","surface-container-highest":"#d3e4fe","inverse-on-surface":"#eaf1ff","on-tertiary-fixed-variant":"#004c6e","secondary-container":"#dae2fd","surface":"#f8f9ff","surface-dim":"#cbdbf5","on-primary-container":"#9ffdd3","on-error-container":"#93000a","on-tertiary":"#ffffff","tertiary":"#00567d","primary-fixed-dim":"#7bd8b1","secondary":"#565e74","inverse-surface":"#213145","surface-container-low":"#eff4ff","error":"#ba1a1a","on-primary-fixed-variant":"#00513a","tertiary-fixed":"#c9e6ff","on-secondary":"#ffffff","on-tertiary-fixed":"#001e2f","surface-container":"#e5eeff","tertiary-container":"#0070a0","outline-variant":"#bdc9c1","surface-bright":"#f8f9ff","secondary-fixed":"#dae2fd","secondary-fixed-dim":"#bec6e0","on-tertiary-container":"#d7ecff","primary-container":"#047857","tertiary-fixed-dim":"#89ceff","surface-variant":"#d3e4fe"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-lg":"2rem","space-md":"0.75rem","space-lg":"1.25rem","space-xl":"2rem","margin-md":"1.5rem","gutter-lg":"1.5rem","margin":"1rem","space-xs":"0.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"display-lg":["Inter"],"body-sm":["Inter"],"data-mono":["Inter"],"display-lg-mobile":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"data-mono":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"display-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface text-on-surface font-body-md text-body-md"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="p-space-lg bg-surface-container flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Terminal POS</span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">Caja #04</span></div><div class="font-headline-sm text-headline-sm text-on-surface">Tienda #104</div><div class="font-body-sm text-body-sm text-on-surface-variant">Av. Providencia, Santiago</div></div><nav class="flex flex-col gap-space-xs p-space-sm" data-active-classes="bg-primary-container text-on-primary font-label-md"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard-general" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-md text-label-md flex-1">Dashboard General</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl transition-colors bg-primary-container text-on-primary font-label-md" data-path="punto-de-venta" href="#"><span class="material-symbols-outlined text-[20px]">point_of_sale</span><span class="font-label-md text-label-md flex-1">Punto de Venta (POS)</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inventario-central" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-md text-label-md flex-1">Inventario Central</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alertas-de-stock" href="#"><span class="material-symbols-outlined text-[20px]">warning</span><span class="font-label-md text-label-md flex-1">Alertas de Stock</span><span class="px-space-xs py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm">14</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sincronizacion-offline" href="#"><span class="material-symbols-outlined text-[20px]">sync_saved_locally</span><span class="font-label-md text-label-md flex-1">Sincronización Offline</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">2 Pend.</span></a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] flex flex-col gap-space-xs"><div class="flex items-center justify-between text-on-surface"><span class="font-label-sm text-label-sm font-semibold flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary">database</span>Buffer Local</span><button class="text-primary hover:text-on-surface-variant" type="button"><span class="material-symbols-outlined text-[16px]">info</span></button></div><p class="font-body-sm text-body-sm text-on-surface-variant">2 transacciones en SQLite local</p></div><div class="flex items-center justify-between pt-space-xs"><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" data-path="soporte-ti" href="#"><span class="material-symbols-outlined text-[18px]">help</span>Soporte TI</a><a class="flex items-center gap-space-xs text-error hover:text-on-error-container font-label-sm text-label-sm" data-path="login" href="#"><span class="material-symbols-outlined text-[18px]">logout</span>Cerrar Sesión</a></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="AndinaConnect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCxILD-4PKg0mdhxdnQKhigioiW4ayCso40I_ASXI2cAmBp2dZDiut6oe_eODGFW-simxTXJGWHV1rYgo8Na152HzOdH462iIpjcS0T4YQoc1KcBzEOzE3a3rtMrZxp1lnL2xLu8zm9c0ca5g7DFoD20Z30m5NXsTQkc-DApXiOu9vsMu1hiqfKBl6Py--ax438aOU7YrBpxhnAoqn2Noc0MMt3PNpJRSfzy18VxmnR"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">AndinaConnect</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supermercados Andina S.A. | Sucursal Providencia #104</span></div></div><div class="flex items-center gap-space-md"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-[18px] text-on-surface-variant pointer-events-none">qr_code_scanner</span><input class="pl-8 pr-12 py-1 h-8 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] w-64" placeholder="Buscar producto / SKU (Ctrl+K)..." type="text"/><kbd class="absolute right-space-sm px-1 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">Ctrl+K</kbd></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span></span><span>Sistema En Línea • Sincronizado hace 1m</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">wifi</span><span>Modo Online / WiFi 5G</span></div><button class="relative p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-0 right-0 h-4 w-4 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center text-[10px]">3</span></button><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">storefront</span><span>Sucursal #104 - Av. Providencia</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEoxhcuRgRkIe-AhplsJvhVFqe0KKeDgwHroC1PVS2J8JGb7SNixXziWXa0WBlg4oC9wf-vo9kCtek2e049ygVK_aJTflv0lSWhlI2cOe2U06eQjAwxVgn_zia5B0FYbirIcSbhDClWy3CE52ugAwWl1mJmR8N925nq3MSdvXFdim_V64ls-WbLOOXaszckg4VeDfCo0ZyYounztsmQIUBu1khAQDRHha_wyGmIl8"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Carolina Soto</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Supervisora de Tienda</span></div></div></div></header><main class="w-full pt-14 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top POS Context Bar -->
+<div class="w-full bg-surface-container-lowest shadow-sm px-space-lg py-space-sm flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container text-on-surface font-label-md">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-semibold text-on-surface">Caja #04</span>
+<span class="text-on-surface-variant">• Terminal Verifone V240m Conectado</span>
+</div>
+<div class="hidden xl:flex items-center gap-space-xs text-on-surface-variant font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">badge</span>
+<span>Cajera: <strong class="text-on-surface">Francisca Morales</strong></span>
+<span class="text-outline-variant">|</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>Sucursal Providencia</span>
+</div>
+</div>
+<!-- Center Connection Pill with Interactive Toggle -->
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed shadow-sm font-label-md transition-all" id="connectionPill">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" id="pulseRing"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary" id="pulseDot"></span>
+</span>
+<span class="font-semibold tracking-wide" id="connectionText">MODO ONLINE (Sincronizado)</span>
+</div>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm flex items-center gap-1 transition-colors" id="toggleOfflineBtn" type="button">
+<span class="material-symbols-outlined text-[15px]">wifi_off</span>
+<span id="toggleOfflineLabel">Simular Pérdida de Conexión</span>
+</button>
+</div>
+<!-- Quick Action Hotkeys -->
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md flex items-center gap-space-xs transition-colors" type="button">
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-sm">F2</kbd>
+<span>Nuevo Cliente</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md flex items-center gap-space-xs transition-colors" type="button">
+<kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-sm">F8</kbd>
+<span>Reimprimir Último Ticket</span>
+</button>
+</div>
+</div>
+<!-- Main POS Split Workspace -->
+<div class="w-full p-space-md grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- LEFT COLUMN (60% ~ 7 of 12 cols on desktop) - Search & Product Catalog -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Barcode / SKU Omnichannel Search Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="relative flex items-center w-full">
+<div class="absolute left-space-md flex items-center gap-space-xs text-primary pointer-events-none">
+<span class="material-symbols-outlined text-[24px]">barcode_scanner</span>
+<span class="text-outline-variant font-mono">|</span>
+</div>
+<input class="w-full pl-16 pr-32 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary shadow-sm" id="skuSearchInput" placeholder="Escanear código de barras (EAN-13) o buscar por nombre (ej. Palta Hass, Marraqueta, Leche Soprole)..." type="text"/>
+<div class="absolute right-space-sm flex items-center gap-1 pointer-events-none">
+<span class="px-1.5 py-1 rounded bg-surface-container font-label-sm text-on-surface-variant shadow-sm">[F3] Balanza</span>
+<span class="px-1.5 py-1 rounded bg-surface-container font-label-sm text-on-surface-variant shadow-sm">[F4] PLU</span>
+</div>
+</div>
+<!-- Scale & Quick Pesables Hotbar (Panadería & Verdulería) -->
+<div class="flex items-center justify-between pt-space-xs px-1">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">scale</span>
+<span>Balanza Toledo Conectada:</span>
+<span class="font-data-mono text-data-mono font-semibold text-primary px-space-xs py-0.5 rounded bg-surface-container-high">0.000 kg (Tara: 0.00)</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-on-surface-variant">
+<span class="text-secondary font-medium">PLU Rápido:</span>
+<button class="px-2 py-0.5 rounded bg-surface-container hover:bg-surface-container-high text-on-surface" type="button">4011 Banana</button>
+<button class="px-2 py-0.5 rounded bg-surface-container hover:bg-surface-container-high text-on-surface" type="button">4046 Palta</button>
+<button class="px-2 py-0.5 rounded bg-surface-container hover:bg-surface-container-high text-on-surface" type="button">1001 Pan</button>
+</div>
+</div>
+</div>
+<!-- Category Filter Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 text-label-md">
+<button class="px-space-md py-2 rounded-xl bg-primary-container text-on-primary font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">stars</span>
+<span>Más Vendidos</span>
+</button>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">nutrition</span>
+<span>Frutas & Verduras (Pesables)</span>
+</button>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">egg_alt</span>
+<span>Lácteos</span>
+</button>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">shopping_bag</span>
+<span>Abarrotes</span>
+</button>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">liquor</span>
+<span>Bebidas & Licores</span>
+</button>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant font-label-md whitespace-nowrap shadow-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">bakery_dining</span>
+<span>Panadería</span>
+</button>
+</div>
+<!-- Product Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-space-md">
+<!-- Card 1: Palta Hass Granel 1kg -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm">PLU #4046</span>
+<span class="font-label-sm text-primary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">scale</span> Balanza
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-low overflow-hidden relative my-1">
+<img class="w-full h-full object-cover" data-alt="Close up photographic shot of freshly harvested ripe Chilean Hass avocados with dark textured pebbled skin piled in a clean wooden crate under crisp supermarket retail lighting, soft green highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX8i3oEJFrbnZMPQ9H0thFXWaLCNTiwLNtRlZ5rSlGxBhHXUO9yUG8CY2LvnGti138HCbd1pQ1z4cz9Ai23YJYr0G6foCdmWTcq-6zYOc0J2qWkKLlyArWrIaBm3B-k9pQpZImdQgUzoP0QZtJ7Jq2ILoNjA60YCc41qMNdd_KzvvOLP19bPIRASJeYVpmHDKOhNTfeABIH7pnKhXtG3t04gNuK0BA03k9LHBPw9Y"/>
+<div class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm font-semibold shadow-sm">
+                45 kg en sala
+              </div>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">Palta Hass Granel 1kg</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verdulería • Origen Quillota</p>
+</div>
+<div class="pt-space-md flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Precio Kg</span>
+<span class="font-headline-md text-headline-md font-data-mono text-on-surface">$4.990 <span class="font-label-sm text-label-sm text-secondary font-normal">CLP</span></span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md flex items-center gap-1 shadow-sm active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Agregar</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Leche Colun Entera 1L -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm">EAN 780123456</span>
+<span class="font-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">inventory</span> 120 unid
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-low overflow-hidden relative my-1">
+<img class="w-full h-full object-cover" data-alt="Studio commercial packshot of a carton tetra pak of fresh whole milk Colun on a spotless clean white retail pedestal, soft natural dairy glow, sharp branding clarity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCaAmLj3QRNtDWYSI7z7UUjGK9s0PPNWdD4wxmXUerfedYkhjFoaEzJvCfyas1kcdndOPDtgMQTHvif88cyqdqHvFqdcsrFdoHCGIybMKthc6taLOCem-PfBr3bX0nigKQnpDoOgpycMrti5vSJd0YvOZifyHuILrl4pCSyutLoRK9tMWvJeyDc3POwB1qiULZVXnjLNoMC40GTQSdwzz3B3M1sZsUYZWrSUg2W-o"/>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">Leche Colun Entera 1L</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lácteos • Tetra Brik</p>
+</div>
+<div class="pt-space-md flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Unidad</span>
+<span class="font-headline-md text-headline-md font-data-mono text-on-surface">$1.190 <span class="font-label-sm text-label-sm text-secondary font-normal">CLP</span></span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md flex items-center gap-1 shadow-sm active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Agregar</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Aceite vegetal Maravilla 1L -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm">EAN 780987654</span>
+<span class="font-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">inventory</span> 88 unid
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-low overflow-hidden relative my-1">
+<img class="w-full h-full object-cover" data-alt="Clear plastic bottle of pure golden sunflower cooking oil with warm amber reflection, clean transparent supermarket grocery setting with soft depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdqP1sS7rXoeaX1fogBTTqD_1mlZboKtmKNhLeMK9arC659CvEn6VUtRS4AmF9ICzP1JpZdb4H-dU3XZDbDQ6tSVv7n2sL_pyAsvccJ7p0qju9hh6GM4bwndhnrjL8zwELByQNrM14aQ0zWerMU6jwD57zHhB9yfRHUJXWhcNbA7Dr0BF2OWzM5t9c2ajFqUc7bSpRenNvl_6laZ0z7tO3PqqKKICwhQW18akA4Ls"/>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">Aceite vegetal Maravilla 1L</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Abarrotes • 100% Maravilla</p>
+</div>
+<div class="pt-space-md flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Unidad</span>
+<span class="font-headline-md text-headline-md font-data-mono text-on-surface">$2.490 <span class="font-label-sm text-label-sm text-secondary font-normal">CLP</span></span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md flex items-center gap-1 shadow-sm active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Agregar</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Detergente Omo Ultra 3kg -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm">EAN 780554433</span>
+<span class="font-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">inventory</span> 14 unid
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-low overflow-hidden relative my-1">
+<img class="w-full h-full object-cover" data-alt="Modern high efficiency laundry powder detergent box in vivid blue and white packaging with clean crisp graphic splashes, bright commercial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5VPhE_-xcUjR5ycQyqOXl2Gc84E2L89B39cACNTQIOQD0HMYLa2nXisgC-dPN7ftLMkGPkWIkLMvf1ndgpPeA42xrFhOiCTSPyU9pyLLCk5yD6yal1k-vg6sGP489ZezzrINEke8iUHGqkmtv-DDgKvKUFRK7GmvQ9Z9PiFMcBK5i-8wVjJmnL90cyFK18usDzUqdZVZwAr-d3JaubJ-wgne4dT6LIJHC3ZHqj7c"/>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">Detergente Omo Ultra 3kg</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Limpieza • Polvo Multiacción</p>
+</div>
+<div class="pt-space-md flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Unidad</span>
+<span class="font-headline-md text-headline-md font-data-mono text-on-surface">$8.990 <span class="font-label-sm text-label-sm text-secondary font-normal">CLP</span></span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md flex items-center gap-1 shadow-sm active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Agregar</span>
+</button>
+</div>
+</div>
+<!-- Card 5: Marraqueta Fresca 1kg -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm">PLU #1001</span>
+<span class="font-label-sm text-primary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">scale</span> 62 kg
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-low overflow-hidden relative my-1">
+<img class="w-full h-full object-cover" data-alt="Traditional fresh Chilean marraqueta bread golden crusty batido loaves stacked warm in a bakery basket with artisan flour dusting under warm ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZuWSzxFzHseyKWzNtvPJ1qx5r5ZhuV16LFziHY-RwGgGxb1Ar5c9kWLCbI14HnU8T5teFmUWlgVe3ipjUcurPnAKCwCGH_sWXx7njzocAKgFwkT2SjEB6GfILFRqTSHwenjC5r0wxzt9q-sYyrWlVYrkUr-x8LHs3XSdNd9dicyH1EYaKF4paE_ampMxt53aXanE5srkSqT0ZYqc5RrnABRyQjo3vNbpFSgrCCEA"/>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">Marraqueta Fresca 1kg</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Panadería del Día • Hornada 11:30</p>
+</div>
+<div class="pt-space-md flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Precio Kg</span>
+<span class="font-headline-md text-headline-md font-data-mono text-on-surface">$1.890 <span class="font-label-sm text-label-sm text-secondary font-normal">CLP</span></span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md flex items-center gap-1 shadow-sm active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Agregar</span>
+</button>
+</div>
+</div>
+<!-- Card 6: Coca-Cola Zero 1.5L (DESHABILITADA / AGOTADO) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between relative overflow-hidden opacity-85">
+<!-- Disabled Overlay Scrim -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-error text-on-error font-label-sm font-semibold tracking-wider uppercase">AGOTADO</span>
+<span class="font-label-sm text-error font-medium flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">block</span> 0 unid
+              </span>
+</div>
+<div class="w-full h-28 rounded-lg bg-surface-container-high overflow-hidden relative my-1 grayscale contrast-75">
+<img class="w-full h-full object-cover opacity-60" data-alt="Chilled plastic bottle of black cola soft drink with condensation droplets against a clean subtle supermarket grocery background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHdcwth41UGLA8NXb-dMfS-NoUB-1EVN3AfRf8uPWRZqCBaBKLQ3ApN7jlxDbxJkwwupZE9uYQHoGLqCsEiKeaoegArsUPdL9295vg7lLbC8G7cdk9tOWuC72kAfOJw_FGvJE-LsnCnc97CDwb1y4vfBMEJwbdU98wwryw_lJubtVPkYkcSDQTvIcMstdep-bSs_XPi2b7Wp4QYOz49DwnRv3x1OoN8ZKjDBNtZZs"/>
+<div class="absolute inset-0 bg-surface/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-[36px] text-error">cancel</span>
+</div>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface line-through opacity-70 leading-snug">Coca-Cola Zero 1.5L</h2>
+<!-- Prominent Stock Warning Callout -->
+<div class="p-space-xs rounded-lg bg-error-container text-on-error-container flex items-start gap-1.5 mt-1">
+<span class="material-symbols-outlined text-[16px] text-error flex-shrink-0 mt-0.5">error</span>
+<span class="font-body-sm text-body-sm leading-tight font-medium">¡Sin existencias en sala ni bodega! No es posible vender.</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Unidad</span>
+<span class="font-headline-md text-headline-md font-data-mono text-outline line-through">$1.750 CLP</span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface-variant opacity-60 font-label-md flex items-center gap-1 cursor-not-allowed" disabled="" type="button">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Bloqueado</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Numeric Pad / Scale Shortcut Strip -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">dialpad</span>
+            Teclado Funcional Cajero:
+          </span>
+<div class="flex items-center gap-1 font-label-sm">
+<kbd class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm font-semibold">[Espacio] Pesar</kbd>
+<kbd class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm font-semibold">[*] Multiplicar Cantidad</kbd>
+<kbd class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm font-semibold">[ESC] Limpiar Fila</kbd>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+<span>Balanza Calibrada DICTUC #9921</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN (40% ~ 5 of 12 cols on desktop) - Sale Cart & Instant Checkout -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Cart Container Box -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md flex flex-col gap-space-sm">
+<!-- Ticket Header -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Ticket en Proceso</span>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Comprobante de Venta Activo</h1>
+<span class="font-data-mono text-body-sm text-tertiary">Folio Provisorio #B-88219</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">4 Ítems</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">14:28:44 hrs</span>
+</div>
+</div>
+<!-- Inventory Warning Alert Banner Inside Cart -->
+<div class="p-space-sm rounded-lg bg-surface-container-high text-on-surface flex items-start gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary flex-shrink-0 mt-0.5">warning</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Alerta de Existencias en Carrito</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atención: Solo quedan 2 unidades disponibles de <em>Aceite vegetal Maravilla 1L</em> en góndola.</span>
+</div>
+</div>
+<!-- Itemized Cart Product List -->
+<div class="flex flex-col gap-space-xs max-h-[340px] overflow-y-auto pr-1">
+<!-- Item 1: Leche Colun 1L -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-between gap-space-sm transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 flex-1">
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm font-semibold mt-0.5">1</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Leche Colun Entera 1L</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-data-mono">2 un x $1.190 CLP</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<!-- Stepper Controls -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface hover:bg-surface-container text-body-md font-bold" type="button">-</button>
+<span class="w-6 text-center font-data-mono font-semibold text-on-surface">2</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface hover:bg-surface-container text-body-md font-bold" type="button">+</button>
+</div>
+<span class="font-data-mono font-semibold text-on-surface w-20 text-right">$2.380</span>
+<button class="text-error hover:text-on-error-container p-1 rounded hover:bg-error-container/30 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Palta Hass Granel (Pesable) -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-between gap-space-sm transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 flex-1">
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm font-semibold mt-0.5">2</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Palta Hass Granel</span>
+<span class="material-symbols-outlined text-[14px] text-primary">scale</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-data-mono">1.250 kg x $4.990/kg (PLU 4046)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<span class="px-2 py-1 rounded bg-surface-container-highest text-on-surface-variant font-label-sm">Balanza #1</span>
+<span class="font-data-mono font-semibold text-on-surface w-20 text-right">$6.238</span>
+<button class="text-error hover:text-on-error-container p-1 rounded hover:bg-error-container/30 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Aceite Maravilla 1L -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-between gap-space-sm transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 flex-1">
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm font-semibold mt-0.5">3</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Aceite vegetal Maravilla 1L</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-data-mono">1 un x $2.490 CLP</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface hover:bg-surface-container text-body-md font-bold" type="button">-</button>
+<span class="w-6 text-center font-data-mono font-semibold text-on-surface">1</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface hover:bg-surface-container text-body-md font-bold" type="button">+</button>
+</div>
+<span class="font-data-mono font-semibold text-on-surface w-20 text-right">$2.490</span>
+<button class="text-error hover:text-on-error-container p-1 rounded hover:bg-error-container/30 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 4: Marraqueta Fresca -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-between gap-space-sm transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 flex-1">
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm font-semibold mt-0.5">4</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Marraqueta Fresca Hornada</span>
+<span class="material-symbols-outlined text-[14px] text-primary">scale</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-data-mono">2.000 kg x $1.890/kg (PLU 1001)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<span class="px-2 py-1 rounded bg-surface-container-highest text-on-surface-variant font-label-sm">Balanza #1</span>
+<span class="font-data-mono font-semibold text-on-surface w-20 text-right">$3.780</span>
+<button class="text-error hover:text-on-error-container p-1 rounded hover:bg-error-container/30 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Financial Subtotals & Fiscal Breakdown in CLP -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-xs mt-space-xs shadow-inner">
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Subtotal Neto:</span>
+<span class="font-data-mono font-medium text-on-surface">$12.511 CLP</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">IVA Débito Fiscal (19%):</span>
+<span class="font-data-mono font-medium text-on-surface">$2.377 CLP</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+              Redondeo Ley 20.956 (Efectivo):
+              <span class="material-symbols-outlined text-[14px] text-secondary">info</span>
+</span>
+<span class="font-data-mono font-medium text-on-surface">$0 CLP</span>
+</div>
+<div class="pt-space-sm mt-space-xs flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Total a Cobrar</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Medio preferente: Tarjeta / Efectivo</span>
+</div>
+<div class="text-right">
+<span class="font-display-lg text-display-lg text-primary tracking-tight font-black font-data-mono">
+                $14.888 <span class="font-headline-sm text-headline-sm font-semibold">CLP</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Quick Checkout CTA Actions -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<!-- Primary Checkout Trigger -->
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-primary-container hover:bg-primary text-on-primary font-headline-sm text-headline-sm font-bold flex items-center justify-center gap-space-sm shadow-md active:scale-[0.99] transition-all" id="payCheckoutBtn" type="button">
+<span class="material-symbols-outlined text-[24px]">point_of_sale</span>
+<span>Confirmar Venta y Cobrar (F12)</span>
+</button>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="py-2 px-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md flex items-center justify-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">pause_circle</span>
+<span>Retener Carrito (F6)</span>
+</button>
+<button class="py-2 px-space-sm rounded-lg bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label-md flex items-center justify-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+<span>Anular Ticket</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Receipt Success Widget / SII Electronic Voucher Card (Overlay or Floating Drawer) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col gap-space-sm relative overflow-hidden" id="receiptSuccessModal">
+<!-- Header of Digital Voucher Preview -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Comprobante Emitido con Éxito</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Boleta Electrónica SII • Timbre 100% Válido</span>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm font-semibold">DTE Aprobado</span>
+</div>
+<!-- Thermal Receipt Detailed Mirror -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs font-mono text-body-sm text-on-surface">
+<div class="text-center pb-space-xs">
+<p class="font-bold text-label-md">SUPERMERCADOS ANDINA S.A.</p>
+<p class="text-body-sm text-on-surface-variant">R.U.T.: 76.432.890-K</p>
+<p class="text-body-sm text-on-surface-variant">Giro: Venta Minorista Supermercado</p>
+<p class="text-body-sm text-on-surface-variant">Sucursal #104: Av. Providencia 2185, Stgo</p>
+<p class="font-bold text-tertiary mt-1">BOLETA ELECTRÓNICA Nº 104-89204</p>
+</div>
+<div class="flex justify-between py-1 text-on-surface font-data-mono">
+<span>TOTAL PAGADO:</span>
+<span class="font-bold text-primary">$14.888 CLP</span>
+</div>
+<!-- Electronic Payment Details -->
+<div class="p-space-xs rounded bg-surface-container-lowest flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">credit_card</span>
+<div>
+<p class="font-semibold text-on-surface leading-tight">Tarjeta Débito Redcompra</p>
+<p class="text-[11px] text-on-surface-variant">BancoEstado • CuentaRUT ****9412</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface text-[12px]">Operación: #884102</p>
+<p class="text-[11px] text-primary font-medium">Transbank Aprobado</p>
+</div>
+</div>
+<!-- QR Fiscal Electronic Signature Placeholder -->
+<div class="pt-space-xs flex items-center justify-between gap-space-md">
+<div class="w-16 h-16 rounded bg-surface-container-lowest p-1 flex items-center justify-center flex-shrink-0 shadow-sm">
+<!-- Inline SVG Fiscal QR Pattern Simulation -->
+<svg class="w-full h-full text-on-surface" fill="currentColor" viewbox="0 0 48 48">
+<rect fill="none" height="16" rx="2" stroke="currentColor" stroke-width="4" width="16" x="4" y="4"></rect>
+<rect fill="currentColor" height="8" width="8" x="8" y="8"></rect>
+<rect fill="none" height="16" rx="2" stroke="currentColor" stroke-width="4" width="16" x="28" y="4"></rect>
+<rect fill="currentColor" height="8" width="8" x="32" y="8"></rect>
+<rect fill="none" height="16" rx="2" stroke="currentColor" stroke-width="4" width="16" x="4" y="28"></rect>
+<rect fill="currentColor" height="8" width="8" x="8" y="32"></rect>
+<rect fill="currentColor" height="6" width="6" x="28" y="28"></rect>
+<rect fill="currentColor" height="6" width="6" x="38" y="28"></rect>
+<rect fill="currentColor" height="6" width="10" x="34" y="38"></rect>
+</svg>
+</div>
+<div class="flex flex-col text-on-surface-variant text-[11px] leading-tight">
+<span class="font-semibold text-on-surface">Timbre Electrónico SII</span>
+<span>Res. Exenta Nº 80 de 2014</span>
+<span>Verifique documento en: <em class="text-tertiary">sii.cl / andina.cl</em></span>
+</div>
+</div>
+</div>
+<!-- Receipt Actions -->
+<div class="flex items-center justify-end gap-space-xs pt-1">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">print</span>
+<span>Imprimir Físico (F9)</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-tertiary-container text-on-tertiary-container hover:bg-tertiary hover:text-on-tertiary font-label-md flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+<span>Enviar al WhatsApp / RUT</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script for POS Functionality -->
+<script>
+    (function initPOS() {
+      const toggleBtn = document.getElementById('toggleOfflineBtn');
+      const toggleLabel = document.getElementById('toggleOfflineLabel');
+      const pill = document.getElementById('connectionPill');
+      const text = document.getElementById('connectionText');
+      const ring = document.getElementById('pulseRing');
+      const dot = document.getElementById('pulseDot');
+      const searchInput = document.getElementById('skuSearchInput');
+      const payCheckoutBtn = document.getElementById('payCheckoutBtn');
+      const receiptCard = document.getElementById('receiptSuccessModal');
+
+      let isOnline = true;
+
+      if (toggleBtn && pill && text && ring && dot && toggleLabel) {
+        toggleBtn.addEventListener('click', () => {
+          isOnline = !isOnline;
+          if (isOnline) {
+            pill.className = "flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed shadow-sm font-label-md transition-all";
+            text.textContent = "MODO ONLINE (Sincronizado)";
+            ring.className = "animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75";
+            dot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-primary";
+            toggleLabel.textContent = "Simular Pérdida de Conexión";
+          } else {
+            pill.className = "flex items-center gap-space-xs px-space-md py-1 rounded-full bg-error-container text-on-error-container shadow-sm font-label-md transition-all";
+            text.textContent = "MODO OFFLINE (Buffer Local Activo)";
+            ring.className = "hidden";
+            dot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-error";
+            toggleLabel.textContent = "Restablecer Conexión";
+          }
+        });
+      }
+
+      // Keyboard Shortcut listener (F12 for pay, F2 for new client)
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'F12') {
+          e.preventDefault();
+          if (payCheckoutBtn) payCheckoutBtn.click();
+        } else if (e.key === 'F2') {
+          e.preventDefault();
+          if (searchInput) {
+            searchInput.value = '';
+            searchInput.focus();
+          }
+        }
+      });
+
+      // Quick highlight trigger on Cobrar
+      if (payCheckoutBtn && receiptCard) {
+        payCheckoutBtn.addEventListener('click', () => {
+          receiptCard.classList.add('ring-2', 'ring-primary', 'transition-all');
+          receiptCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => {
+            receiptCard.classList.remove('ring-2', 'ring-primary');
+          }, 1500);
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>
